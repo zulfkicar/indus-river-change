@@ -1,12 +1,14 @@
-# Could gaps in satellite coverage explain the Indus water loss at Chashma?
+# Satellite-Based Analysis of Surface Water Change Along the Indus River, 1990–2021
 
-Open the [swipe map](map.html) at Chashma and compare February 2000 with February 2019. The blue area appears to shrink. But a blank patch on a satellite map can mean two very different things: the ground was dry, or the satellite never got a usable view of it.
+## Introduction
 
-I wanted to know **how much of the apparent loss could be explained by missing observations alone**. I compared February with February and October with October at four stretches of the Indus: Jinnah, Chashma, Dera Ismail Khan and Taunsa. The monthly maps cover 1990–2021.
+Satellite observations provide a long record of surface water along the Indus River, but the area observed varies from one month to another. A decline in mapped water area may reflect a physical change in the river, a gap in satellite coverage or a combination of the two. Treating unobserved locations as dry land can distort the estimated change.
 
-First I counted water only where both maps had a reading. Then I gave every missing pixel the label most likely to overturn the result. If the direction of change survived that test, gaps in coverage alone couldn’t explain it.
+I used monthly surface water classifications from the Joint Research Centre’s Global Surface Water dataset to examine four reaches of the Indus at Jinnah, Chashma, Dera Ismail Khan and Taunsa. I compared February and October separately to limit seasonal differences. For each comparison, I measured change at locations observed on both dates and calculated the largest effect that missing observations could have on the result.
 
-## What survived the test at Chashma?
+[Read the notebook](study.ipynb) · [Explore the swipe map](map.html)
+
+## Surface water change at Chashma
 
 Between February 2000 and February 2019, the area classified as water near Chashma fell by **31.78 km²** on pixels observed both times. Even if every missing pixel was dry in 2000 and wet in 2019, the full area would still show a loss of at least **27.53 km²**.
 
