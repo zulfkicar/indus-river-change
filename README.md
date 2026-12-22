@@ -6,7 +6,7 @@ Satellite observations provide a long record of surface water along the Indus Ri
 
 I used monthly surface water classifications from the Joint Research Centre’s Global Surface Water dataset to examine four reaches of the Indus at Jinnah, Chashma, Dera Ismail Khan and Taunsa. I compared February and October separately to limit seasonal differences. For each comparison, I measured change at locations observed on both dates and calculated the largest effect that missing observations could have on the result.
 
-[Read the notebook](study.ipynb) · [Explore the swipe map](map.html)
+[Read the notebook](study.ipynb) · [Explore the live swipe map](https://zulfkicar.github.io/indus-river-change/)
 
 ## Surface water change at Chashma
 
