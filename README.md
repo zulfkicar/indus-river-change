@@ -1,6 +1,12 @@
 # Could gaps in satellite coverage explain the Indus water loss at Chashma?
 
-A satellite map can show less water because the river changed or because the satellite missed part of it. I compared four stretches of the Indus from 1990 to 2021, matching observations from the same month and testing how much the missing pixels could change the answer.
+Open the [swipe map](map.html) at Chashma and compare February 2000 with February 2019. The blue area appears to shrink. But a blank patch on a satellite map can mean two very different things: the ground was dry, or the satellite never got a usable view of it.
+
+I wanted to know **how much of the apparent loss could be explained by missing observations alone**. I compared February with February and October with October at four stretches of the Indus: Jinnah, Chashma, Dera Ismail Khan and Taunsa. The monthly maps cover 1990–2021.
+
+First I counted water only where both maps had a reading. Then I gave every missing pixel the label most likely to overturn the result. If the direction of change survived that test, gaps in coverage alone couldn’t explain it.
+
+## What survived the test at Chashma?
 
 Between February 2000 and February 2019, the area classified as water near Chashma fell by **31.78 km²** on pixels observed both times. Even if every missing pixel was dry in 2000 and wet in 2019, the full area would still show a loss of at least **27.53 km²**.
 
